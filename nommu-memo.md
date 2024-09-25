@@ -2,3 +2,19 @@
 https://gcc.gnu.org/bugzilla/show_bug.cgi?id=67812
 
 - how risc-v nommu uses gcc ? (https://github.com/riscv-collab/riscv-gnu-toolchain)
+
+- uclinux memo: https://www.monstr.eu/wiki/doku.php?id=uclibc:uclibc
+
+### nommu in general
+- drop nommu support on LTP(long thread): https://lore.kernel.org/ltp/20240411143025.352507-1-pvorel@suse.cz/
+
+### fsbase/gsbase resiter
+- https://docs.kernel.org/arch/x86/x86_64/fsgs.html
+- https://wiki.osdev.org/SWAPGS
+- https://fasterthanli.me/series/making-our-own-executable-packer/part-13
+
+## vfork/fork, etc
+- https://gist.github.com/nicowilliams/a8a07b0fc75df05f684c23c18d7db234
+
+## ELF, fdpic, etc
+- https://lore.kernel.org/lkml/d2d1acae-b2a1-9f41-d3bf-9d3b35a62664@landley.net/T/
