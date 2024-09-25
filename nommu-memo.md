@@ -5,10 +5,10 @@ https://gcc.gnu.org/bugzilla/show_bug.cgi?id=67812
 
 - uclinux memo: https://www.monstr.eu/wiki/doku.php?id=uclibc:uclibc
 
-### nommu in general
+## nommu in general
 - drop nommu support on LTP(long thread): https://lore.kernel.org/ltp/20240411143025.352507-1-pvorel@suse.cz/
 
-### fsbase/gsbase resiter
+## fsbase/gsbase resiter
 - https://docs.kernel.org/arch/x86/x86_64/fsgs.html
 - https://wiki.osdev.org/SWAPGS
 - https://fasterthanli.me/series/making-our-own-executable-packer/part-13
