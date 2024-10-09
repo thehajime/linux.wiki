@@ -20,6 +20,9 @@ https://gcc.gnu.org/bugzilla/show_bug.cgi?id=67812
 ## ELF, fdpic, etc
 - https://lore.kernel.org/lkml/d2d1acae-b2a1-9f41-d3bf-9d3b35a62664@landley.net/T/
 
+## stack, etc (-fstack-protector)
+- https://security.stackexchange.com/questions/158609/how-is-the-stack-protection-enforced-in-a-binary
+
 ## x86 instruction
 - https://wiki.osdev.org/SYSENTER
 - https://uchan.hateblo.jp/entry/2018/02/16/232029
