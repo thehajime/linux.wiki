@@ -15,6 +15,12 @@ https://gcc.gnu.org/bugzilla/show_bug.cgi?id=67812
 
 ## vfork/fork, etc
 - https://gist.github.com/nicowilliams/a8a07b0fc75df05f684c23c18d7db234
+- https://stackoverflow.com/questions/74957125/vforkexecve-strange-when-using-syscall
 
 ## ELF, fdpic, etc
 - https://lore.kernel.org/lkml/d2d1acae-b2a1-9f41-d3bf-9d3b35a62664@landley.net/T/
+
+## x86 instruction
+- https://wiki.osdev.org/SYSENTER
+- https://uchan.hateblo.jp/entry/2018/02/16/232029
+
