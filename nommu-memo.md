@@ -27,3 +27,6 @@ https://gcc.gnu.org/bugzilla/show_bug.cgi?id=67812
 - https://wiki.osdev.org/SYSENTER
 - https://uchan.hateblo.jp/entry/2018/02/16/232029
 
+## misc.
+- https://github.com/ko1nksm/psig (super helpful to debug signals)
+
