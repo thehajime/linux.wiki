@@ -8,6 +8,9 @@ https://gcc.gnu.org/bugzilla/show_bug.cgi?id=67812
 ## nommu in general
 - drop nommu support on LTP(long thread): https://lore.kernel.org/ltp/20240411143025.352507-1-pvorel@suse.cz/
 
+- history
+http://lists.landley.net/pipermail/toybox-landley.net/2024-January/029957.html
+
 ## fsbase/gsbase resiter
 - https://docs.kernel.org/arch/x86/x86_64/fsgs.html
 - https://wiki.osdev.org/SWAPGS
