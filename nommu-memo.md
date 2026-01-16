@@ -7,6 +7,9 @@ https://gcc.gnu.org/bugzilla/show_bug.cgi?id=67812
 
 ## nommu in general
 - drop nommu support on LTP(long thread): https://lore.kernel.org/ltp/20240411143025.352507-1-pvorel@suse.cz/
+- Introduction to uClinux (https://bootlin.com/doc/legacy/uclinux/uclinux_introduction.pdf)
+- arm uclinux (http://events17.linuxfoundation.org/sites/events/files/slides/uClinux%20ELC_43_small.pdf)
+- blackfinn https://web.archive.org/web/20180829084721/https://blackfin.uclinux.org/
 
 - history
 http://lists.landley.net/pipermail/toybox-landley.net/2024-January/029957.html
