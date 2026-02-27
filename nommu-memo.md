@@ -36,3 +36,6 @@ http://lists.landley.net/pipermail/toybox-landley.net/2024-January/029957.html
 ## misc.
 - https://github.com/ko1nksm/psig (super helpful to debug signals)
 
+## SASOS (single address space operating system)
+- http://wiki.c2.com/?SingleAddressSpaceOperatingSystem
+
