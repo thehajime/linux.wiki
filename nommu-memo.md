@@ -38,4 +38,5 @@ http://lists.landley.net/pipermail/toybox-landley.net/2024-January/029957.html
 
 ## SASOS (single address space operating system)
 - http://wiki.c2.com/?SingleAddressSpaceOperatingSystem
+- https://news.ycombinator.com/item?id=7554921
 
