@@ -13,6 +13,7 @@ https://gcc.gnu.org/bugzilla/show_bug.cgi?id=67812
 
 - history
 http://lists.landley.net/pipermail/toybox-landley.net/2024-January/029957.html
+https://www.zopfco.de/entry/2018/12/03/000313
 
 ## fsbase/gsbase resiter
 - https://docs.kernel.org/arch/x86/x86_64/fsgs.html
