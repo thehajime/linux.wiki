@@ -11,6 +11,7 @@ https://gcc.gnu.org/bugzilla/show_bug.cgi?id=67812
 - arm uclinux (http://events17.linuxfoundation.org/sites/events/files/slides/uClinux%20ELC_43_small.pdf)
 - blackfinn https://web.archive.org/web/20180829084721/https://blackfin.uclinux.org/
 - fdpic https://maskray.me/blog/2024-02-20-mmu-less-systems-and-fdpic
+- linux mag: https://www.linuxjournal.com/article/7221
 
 - history
 http://lists.landley.net/pipermail/toybox-landley.net/2024-January/029957.html
